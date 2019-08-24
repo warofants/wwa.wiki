@@ -181,3 +181,7 @@ Leaf Cutter ants (defensive class)
 * NPC class: Nomamyrmex Esenbeckii (“NomaEsen” for short, an AA class)
    * The only species that can successfully eradicate a colony of leafcutters
    * Should be spawned with player choose LC
+
+***
+
+[Original document link, open to comments](https://docs.google.com/document/d/1Ifrb9M22DZtGeZhFImdIjLQhQbWsZbalRC0N4u_YL1A/edit)
