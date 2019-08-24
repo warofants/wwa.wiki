@@ -39,7 +39,7 @@ Before you send the code PR to the organizational Branch, here are the key thing
 6. Then raise a PR from your master branch to the organizational Development branch. 
 
 ### How to pull other team updates from the organizational master branch:
-[Please follow the steps listed in this stack overflow response](https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository)
+[Please follow the steps listed for syncing a fork](https://help.github.com/en/articles/syncing-a-fork)
 
 ### Branches and Branching Strategy: 
 **Master Branch (master):**  This branch is the main code branch should always be stable and should accept pull request or merges only after the new pull requests are tested and tests are passed.  
