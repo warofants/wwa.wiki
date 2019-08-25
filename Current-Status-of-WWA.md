@@ -20,6 +20,9 @@
       * Create a smaller [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) for your team's assigned task
       * Write and share [pseudocode](https://en.wikipedia.org/wiki/Pseudocode) for your ideas related to your team's assignment 
       * Complete this [GitHub tutorial](https://github.com/firstcontributions/first-contributions) on how to contribute to a project, and when you're done, think about what you will have to do differently on for the WWA project ([hint](https://github.com/warofants/wwa/wiki/GitHub-Source-Code-Management))
+* Mentors:
+   * Once we merge Vera's PR, we need to decide if we're going to combine alextopher's PR into Vera's and decide how to go about that. Assign smaller tasks to all teams?
+   * We will also need to decide what to do with all other PRs
 
 # What have we completed?
 * 12 coding teams with an average of 17 members each and 2-3 mentors on each, 230 total people
