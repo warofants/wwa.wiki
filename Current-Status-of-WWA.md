@@ -23,6 +23,8 @@
 * Mentors:
    * Once we merge Vera's PR, we need to decide if we're going to combine alextopher's PR into Vera's and decide how to go about that. Assign smaller tasks to all teams?
    * We will also need to decide what to do with all other PRs
+* Administrator:
+   * Shift communication focus from Discord to GitHub, and align all Google docs/resources with GitHub resources
 
 # What have we completed?
 * 12 coding teams with an average of 17 members each and 2-3 mentors on each, 230 total people
