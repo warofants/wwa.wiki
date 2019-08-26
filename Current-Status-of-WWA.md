@@ -30,6 +30,7 @@
    * Shift communication focus from Discord to GitHub, and align all Google docs/resources within GitHub resources
    * We are currently on a 5-day free trial for a Trello power-up that auto-syncs all Trello tasks into the GitHub Issues board, and visa-versa. If this proves useful for the project, I will consider keeping it and paying for it.
    * Create a smaller "Code Review" team that won't require as many approvals
+   * Merge team assignment Google docs into each team's project or page on GitHub, give each mentor write access to original doc
 
 # What have we completed?
 * 12 coding teams with an average of 17 members each and 2-3 mentors on each, 230 total people
