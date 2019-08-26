@@ -26,10 +26,13 @@
    * Decide what to do with all other PRs
    * Determine best course of action to break up team assignments into smaller tasks for individuals to work on
 * Administrator:
-   * Team structure changes, will likely be combining some teams into larger teams
+   * Team structure changes, will likely be combining some teams into larger teams. This accomplishes several things:
+      * Some tasks are now irrelevant after PR #71. Combining these teams re-aligns tasks throughout all teams.
+      * Some teams have a low active member base. Combining teams will create more active teams. 
+      * Some mentors have little or no available time to spend on this project. Combing teams means more mentors per team. 
    * Shift communication focus from Discord to GitHub, and align all Google docs/resources within GitHub resources
    * We are currently on a 5-day free trial for a Trello power-up that auto-syncs all Trello tasks into the GitHub Issues board, and visa-versa. If this proves useful for the project, I will consider keeping it and paying for it.
-   * Create a smaller "Code Review" team that won't require as many approvals
+   * Create a smaller "Code Review" team and reduce the number of necessary PR approvals
    * Merge team assignment Google docs into each team's project or page on GitHub, give each mentor write access to original doc
 
 # What have we completed?
@@ -42,4 +45,6 @@
 * A source code management document
 * A first draft MVP structure
 * A first draft UML design
+* Travis-ci and Codecov integration for automated testing
 * Two huge architectural designs (see PR #69 and #71)
+* PR #71 merge into development branch
