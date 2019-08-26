@@ -1,4 +1,4 @@
-## Main Scope of WWA
+# Main Scope of WWA
 
 * This game will be permadeath (for now)
 * Turn-based game, text adventure game
@@ -13,7 +13,7 @@
 
 ***
 
-### Main menu options 
+# Main menu options 
 	
 * NEW GAME button
    * NEW GAME will take player to screen where they select their species 
@@ -32,7 +32,7 @@
 
 ***
 
-### Resources
+# Resources
 * Food: 
    * Individual ants and insects (easy, low source)
    * Has a nourishment value and a moisture value
@@ -54,7 +54,7 @@
 
 ***
 
-### Obstacles
+# Obstacles
 * The need for food and resources (ant population begins reducing at x rate, after x amount of time without food. Timers and status counters always on UI)
 * Aggressors
    * Wasps
@@ -71,7 +71,7 @@
 
 ***
 
-### Colonies
+# Colonies
 
 * Colonies will start with random number of ants, within a specified range
    * Giant Amazonian ants have fewer than 100 individuals
@@ -81,7 +81,7 @@
 
 ***
 
-### Player actions
+# Player actions
 * Colonies will care for livestock (food and health)
 * Construct complex colonies (resources)
 * Pursue agriculture (food)
@@ -89,7 +89,7 @@
 
 ***
 
-### Basic player mechanics
+# Basic player mechanics
 * Turn-based
 * Player makes a move
 * pause the stream
@@ -99,13 +99,13 @@
 
 ***
 
-### Using individual ants
+# Using individual ants
 
 * Player can send scouts out to find other colonies or resources, but these scouts are not player controlled, have RNG chance for success based on what the scouts encounter (for now). 
 
 ***
 
-### Combat
+# Combat
 * Skirmishes
    * Smaller, quicker battles. 25% of the colony will skirmish
    * Can be between same species, except AA can’t fight other AA
@@ -128,7 +128,7 @@
 
 ***
 
-### Class/species specifics
+# Class/species specifics
 
 Starting ant species to choose from (will add more species pending part 2 video from [Kurzgesagt](https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q)):
 ```
@@ -165,7 +165,7 @@ Leaf Cutter ants (defensive class)
 
 ***
 
-### Other Ants
+# Other Ants
 
 * NPC class: P. desertorum (desert ants)
    * Effective defense against all army ant classes
