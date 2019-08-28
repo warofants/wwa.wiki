@@ -1,4 +1,5 @@
-# one responsible for the testOverview
+# Queen Progression
+* one responsible for the testOverview
 * Progression mechanic for the queen. This will be the players method to fine tune their colony down the path of different stats. Consider it the research / upgrades system.
 
 # Brainstorm
