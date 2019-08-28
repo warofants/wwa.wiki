@@ -1,8 +1,8 @@
 # What are we currently working on?
 ## Everyone:
-   * Familiarize yourself with the [Source Code Management doc](https://github.com/warofants/wwa/wiki/GitHub-Source-Code-Management)
+   * Familiarize yourself with the [Source Code Management doc](https://github.com/warofants/wwa/wiki/(02)-GitHub-Source-Code-Management)
    * Per a new decision, all pull requests will need 6 approving reviews before they will be merged
-   * Ongoing MVP development, refer to [this page](https://github.com/warofants/wwa/wiki/Minimum-Viable-Product-(MVP)-structure-for-World-War-of-Ants)
+   * Ongoing MVP development, refer to [this page](https://github.com/warofants/wwa/wiki/(01)-Minimum-Viable-Product-(MVP)-structure-for-World-War-of-Ants)
    * ***(new: 28/8/2019)*** Familiarize yourself with the layout of GitHub [Projects](https://github.com/warofants/wwa/projects), [Issues](https://github.com/warofants/wwa/issues), [Pull requests](https://github.com/warofants/wwa/pulls), and [Wiki](https://github.com/warofants/wwa/wiki)
 ## Mentors: 
    * ***(new: 28/8/2019)*** Make sure your fork is even with the development branch of the main repo
@@ -15,7 +15,7 @@
 
 ![a](https://i.imgur.com/XPLqs9N.png)
    * ***(new: 28/8/2019)*** DM your email to @stranger#4525 so I can allow you to edit the google task docs
-   * ***(completed)*** ~~Veradux's PR #71 needs a few more approvals was merged to development branch, and then we will follow the [Source Code Management doc](https://github.com/warofants/wwa/wiki/GitHub-Source-Code-Management)~~
+   * ***(completed)*** ~~Veradux's PR #71 needs a few more approvals was merged to development branch, and then we will follow the [Source Code Management doc](https://github.com/warofants/wwa/wiki/(02)-GitHub-Source-Code-Management)~~
    * ***(completed)*** ~~Review necessary changes to team assignments once Vera's PR is merged (see pinned message in #team-general)~~
    * ***(updated)*** Ensure your projects have tasks/issues to work on (smaller MVP for tasks, expand task docs, pseudocode, IDE setup, GitHub tutorials, new ideas, etc.)
    * ***(updated)*** Communication: Make sure anyone who is interested in your task knows what needs to be worked on or what doesn't. Make sure they understand the forking/branching/cloning process. 
@@ -33,7 +33,7 @@
       * Create a smaller [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product) for a task you're interested in
       * Create a smaller [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) for a task you're interested in
       * Write and share [pseudocode](https://en.wikipedia.org/wiki/Pseudocode) for your ideas related to your task
-      * Complete this [GitHub tutorial](https://github.com/firstcontributions/first-contributions) on how to contribute to a project, and when you're done, think about what you will have to do differently for the WWA project ([hint](https://github.com/warofants/wwa/wiki/GitHub-Source-Code-Management))
+      * Complete this [GitHub tutorial](https://github.com/firstcontributions/first-contributions) on how to contribute to a project, and when you're done, think about what you will have to do differently for the WWA project ([hint](https://github.com/warofants/wwa/wiki/(02)-GitHub-Source-Code-Management))
    * ***(new: 28/8/2019)*** Once the project you wish to work on has a link to a mentor's development fork, you're free to clone that to your PC
 
 ![a](https://i.imgur.com/dG1a9Yi.png)
