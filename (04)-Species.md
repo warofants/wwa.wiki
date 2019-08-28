@@ -1,4 +1,4 @@
-# Species Team
+# Species
 
 * This could also be called the “immersion” team. Your job is to compile a list of stats by ant species. You may have noticed the other teams haven’t been told to use any sort of “strength multipliers” yet for the different tasks. It’s up to you to come up with which multipliers should exist AND work on balancing them. 
    * An attack bonus is the simplest example but what about unique livestock options 
