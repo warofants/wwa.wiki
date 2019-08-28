@@ -1,4 +1,4 @@
-# Forage Team
+# Forage
 * Starting to develop the code for foraging resources.
 * Will likely have to work with Scouting team to sync up
 * For the start it should just be RNG based but moving forward it would be great to have a more incorrented(?) relationship with the scouting team’s 2d grid. Also think about “moving” resources closer to your base to improve the efficiency of collecting resources. 
