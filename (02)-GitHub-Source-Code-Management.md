@@ -1,13 +1,13 @@
 #  Pre-Requisites: 
-If you are  a developer looking to commit the new changes for your task
+If you are a developer looking to commit the new changes for your task
 * ~~Make sure you are part of a team~~
 * Make sure you talk to your mentor about your idea or bug you have found, so that you can create a branch 
 * Make sure you have access to the mentors github fork of main project
 * Make sure to install git in your workstation
 
 # How to Commit code as a Developer:
-Once you have access to the mentors fork, 
-1. Clone your mentors fork to personal machine. `git clone url-to-clone`
+Once you have access to the mentor's development branch:
+1. Clone your mentor's development branch to your personal machine `git clone --single-branch --branch <branchname> <remote-repo>`
 2. Create a branch with naming convention of feature/task_name or bugfix/task_name `git checkout -b branch_name`
 3. Before committing code:
     1. Remove any local machine references
