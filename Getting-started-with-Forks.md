@@ -15,7 +15,10 @@ For the sake of simplicity this tutorial will keep it very practical.
 ### How to make a fork of WWA
 You need to be logged into github for this to work.
 
-* Go to: `https://github.com/warofants/wwa` ![WWA landing page](https://github.com/warofants/wwa/wiki/images/github_landing.png)
+* Go to: `https://github.com/warofants/wwa`
+
+![WWA landing page](https://github.com/warofants/wwa/wiki/images/github_landing.png)
+
 * In the top right, there is a the fork Symbol, which is what you want to click. ![fork button](https://github.com/warofants/wwa/wiki/images/fork_button.png) The number is irrelevant.
 t- select your account. I you have already forked the same repository once, this will not work. ![fork destination](https://github.com/warofants/wwa/wiki/images/fork_destination.png)
 * Wait for the forking process to finish ![wip fork](https://github.com/warofants/wwa/wiki/images/fork_wip.png)
@@ -39,7 +42,9 @@ Now you have your own project files. For example we will commit this exact guide
 
 ### Basic overview how git works.
 For git there is a little bit of a process which needs explanation and can be a bit overwhelming.
-Please note that i am using this guide as an example, so as I add pictures there will be more files to stage and commit to the next version. ![git graphic](https://github.com/warofants/wwa/wiki/images/git_graphic.png)
+Please note that i am using this guide as an example, so as I add pictures there will be more files to stage and commit to the next version.
+
+![git graphic](https://github.com/warofants/wwa/wiki/images/git_graphic.png)
 
 We could be using git only via the terminal, but this can be a bit tedious and there are better alternatives (We will use VSC builtin git, but we installed gitlense earlier which will give you even more control if you need it.).
 
