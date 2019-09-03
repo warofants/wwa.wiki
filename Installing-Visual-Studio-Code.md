@@ -26,7 +26,7 @@ If you do not have JDK installed, Visual Studio Code will offer you to do so. Wo
 ### Extensions
 
 After launching Visual Studio Code for the first time, we can install a Java Extension to make working with the language more more comfortable.
-You can open the Extensions tab by pressing the ![extensions](images/extensions_menu.PNG) button on the left vertical bar.
+You can open the Extensions tab by pressing the ![extensions](https://github.com/warofants/wwa/wiki/images/extensions_menu.PNG) button on the left vertical bar.
 Download the [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack).
 
 ### Opening the project
