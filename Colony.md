@@ -1,10 +1,7 @@
 # Colony
-* ~~Work with values team~~ create your own values and work with species team to create both unique and common      structures used in ant colonies. brood chambers and farms are just some ideas
+* ~~Work with values team~~ create your own values and work with species team to create both unique and common structures used in ant colonies. brood chambers and farms are just some ideas
 * Work on natural disasters and other things that can destroy a colony.
 * Think of Fallout shelter when designing the colony and related structures, this module will try to give the same feeling as that.
-
-
-
 
 ## Colony mechanics
 * All colonies start with a random number of ants, this number depends on the species of the ant. (Currently, work with a common constant until more information is provided)
@@ -55,7 +52,6 @@
 * This function doesn’t take any parameter
 * Generates a random unused ID for a structure.
 
-
 ## Structures
 * Structures act as nodes of the colony graph
 * Each structure needs to store a certain number of ants.
@@ -64,6 +60,7 @@
 * Each structure has different hp ,storage and production stats.
 
 ## Structure class group implementation
+
 ### Constructor
 * Variable to store the node(structure) health,storage and production stats.
 * A variable to keep track of the structure ID
@@ -74,9 +71,10 @@
 
 ### Structure methods
 * Setter/Getter
-   * These methods set and return the above mentioned values.
+  * These methods set and return the above mentioned values.
 
 ## Different types of structures
+
 ### Storage structures
 * These include resource storage areas, nurseries, barracks.
 
@@ -85,7 +83,7 @@
 * This class needs  variables that keeps track of  the amount of resources there are.(both food and dirt)
 * The resource limit for now is 15 units and can be upgraded.
 
-### Nurseries 
+### Nurseries
 * This class extends the structure class.
 * This class needs a variable to keep track of the amount of larvae in the structure.
 * The larvae die in the state of starvation.
@@ -135,9 +133,6 @@
 ### Healing Chambers
 * TBD
 
-
-	
-
 # NOTES:
 * Once the current tasks are done and approved we will make specialized structures, we have a starting list of ant species so when that time comes, we will need more ideas.
 * Feel free to comment on the document(comment before change, or add in suggestion)
@@ -167,5 +162,3 @@
 ***
 
 [Link to the original document](https://docs.google.com/document/d/14ZrK6CXqnMUoUFCtlNzjaMDxNjT7v6mTOKCm6EhfKHo/edit), open to comments from the public.
-
-

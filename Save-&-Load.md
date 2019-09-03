@@ -4,4 +4,4 @@
 
 ***
 
-[Link to original document](https://docs.google.com/document/d/1GbI6nAyDHTju4_WdtPoOLv9Feereg-TxAg4VrJrnGDs/edit), open to comments from the public. 
+[Link to the original document](https://docs.google.com/document/d/1GbI6nAyDHTju4_WdtPoOLv9Feereg-TxAg4VrJrnGDs/edit), open to comments from the public.
