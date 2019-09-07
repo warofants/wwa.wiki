@@ -8,7 +8,6 @@
 3. Giant Amazonian ants
 4. Leaf Cutter ants
 
-
 ## Army Ant (AA)
 * The most aggressive class in the game, will probably be a player favorite
 * Must attack everything they encounter immediately, even entire colonies
