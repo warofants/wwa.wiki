@@ -1,6 +1,5 @@
 #  Pre-Requisites:
 If you are a developer looking to commit the new changes for your task
-* ~~Make sure you are part of a team~~
 * Make sure you talk to your mentor about your idea or bug you have found, so that you can create a branch
 * Make sure you have access to the mentors github fork of main project
 * Make sure to install git in your workstation
@@ -17,7 +16,11 @@ Once you have access to the mentor's development branch:
 5. Then push the code to the mentors upstream repository. `git push --set-upstream origin branchName` ---> (needs to be done only once.)
 6. Do a pull request to the development branch of your mentor's repository.
 7. Send a Message to the mentor about the changes.
-8. Go to your PR on github.com and choose a label for your PR ![test](https://i.imgur.com/CBlb5yg.png)
+8. Go to your PR on github.com and choose a label for your PR 
+   
+   <kbd>
+     <img src="https://i.imgur.com/CBlb5yg.png">
+   </kbd>
 
 # Mentor Checklist for Accepting Changes:
 Before you send the code PR to the organizational Branch, here are the key things you need to consider before accepting the changes:
