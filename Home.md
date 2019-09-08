@@ -1,3 +1,5 @@
+***\*Note:\**** All dates below are in a day/month/year format
+
 # What are we currently working on?
 
 ## Everyone:
