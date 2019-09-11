@@ -1,4 +1,4 @@
-***\*Note:\**** All dates below are in a day/month/year format
+***\*Note:\**** All dates below are in a DD/MM/YYYY format
 
 # What are we currently working on?
 
@@ -6,9 +6,9 @@
 * Familiarize yourself with the [Source Code Management doc](https://github.com/warofants/wwa/wiki/GitHub-Source-Code-Management) and the process for contributing code. You should be able to answer the question "which branch do you submit a pull request to?"
 * Per a new decision, all pull requests will need 6 approving reviews before they will be merged
 * Familiarize yourself with the layout of GitHub [Projects](https://github.com/warofants/wwa/projects), [Issues](https://github.com/warofants/wwa/issues), [Pull requests](https://github.com/warofants/wwa/pulls), and [Wiki](https://github.com/warofants/wwa/wiki)
-* ***(new: 7/9/2019)*** If you're new to GitHub, I highly recommend watching this video series on YouTube: [Git and GitHub for Poets](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
+* ***(new: 07/09/2019)*** If you're new to GitHub, I highly recommend watching this video series on YouTube: [Git and GitHub for Poets](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
    * And then run through this quick tutorial for contributing: https://github.com/firstcontributions/first-contributions
-* ***(new: 7/9/2019)*** All tasks have been split up onto the [Issues board in GitHub](https://github.com/warofants/wwa/issues). Each Issue should include enough details to get you started. You are free to cherry-pick whatever you would like to work on. If you need help with something specific or need general advice, please reach out to any of the mentors on Discord. See the [Projects tab on GitHub](https://github.com/warofants/wwa/projects) for a list of mentor usernames.
+* ***(new: 07/09/2019)*** All tasks have been split up onto the [Issues board in GitHub](https://github.com/warofants/wwa/issues). Each Issue should include enough details to get you started. You are free to cherry-pick whatever you would like to work on. If you need help with something specific or need general advice, please reach out to any of the mentors on Discord. See the [Projects tab on GitHub](https://github.com/warofants/wwa/projects) for a list of mentor usernames.
 * Once the project you wish to work on has a link to a mentor's development fork, you're free to clone that to your PC
    
    <kbd>
