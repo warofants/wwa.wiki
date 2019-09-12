@@ -1,8 +1,8 @@
 #  Pre-Requisites:
 If you are a developer looking to commit the new changes for your task
-* Make sure you talk to your mentor about your idea or bug you have found, so that you can create a branch
-* Make sure you have access to the mentors github fork of main project
-* Make sure to install git in your workstation
+* If you have a new idea or feature you want to add that isn't already an existing [issue](https://github.com/warofants/wwa/issues), make sure you talk to a mentor about your idea first, and then you can create a branch
+* Make sure you have access to a mentor's github [fork](https://github.com/warofants/wwa/projects) of main project
+* Make sure to install [git](https://git-scm.com/downloads) in your workstation
 
 # How to Commit code as a Developer:
 Once you have access to the mentor's development branch:
