@@ -4,7 +4,7 @@
 
 ## Everyone:
 * Familiarize yourself with the [Source Code Management doc](https://github.com/warofants/wwa/wiki/GitHub-Source-Code-Management) and the process for contributing code. You should be able to answer the question "which branch do you submit a pull request to?"
-* Per a new decision, all pull requests will need 6 approving reviews before they will be merged
+* All pull requests will need ~6~ 5 approving reviews before they will be merged
 * Familiarize yourself with the layout of GitHub [Projects](https://github.com/warofants/wwa/projects), [Issues](https://github.com/warofants/wwa/issues), [Pull requests](https://github.com/warofants/wwa/pulls), and [Wiki](https://github.com/warofants/wwa/wiki)
 * ***(new: 07/09/2019)*** If you're new to GitHub, I highly recommend watching this video series on YouTube: [Git and GitHub for Poets](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
    * And then run through this quick tutorial for contributing: https://github.com/firstcontributions/first-contributions
