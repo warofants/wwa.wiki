@@ -32,7 +32,7 @@ Before you send the code PR to the organizational Branch, here are the key thing
    4. Then select create to create a rule, this will allow any changes to be not pushed directly into master.
    5. Do the same for the development branch.
 2. Check the new PR raised by your mentee for code quality, consistent naming pattern, good comments and syntax errors.
-3. Once you think code is looking good, raise a pull request to the Organizational development Branch, ~~include at least 3 reviewers who are other team mentors etc.~~ This is superseded by GitHub settings to require 6 approval reviews before merging.
+3. Once you think code is looking good, raise a pull request to the Organizational development Branch, GitHub settings require 5 approval reviews before merging.
 4. Once the code passes all the reviewer's review, then it is merged to development branch.
 5. The code will be tested on a couple of other machines, once successful the mentee branch is merged to your master branch, then accept the PR and notify all your mentee about the new master changes. Ask them to re-base their branches according to master to maintain good timeline in commits.
 6. Then raise a PR from your master branch to the organizational Development branch.
